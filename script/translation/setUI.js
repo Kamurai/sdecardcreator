@@ -393,12 +393,21 @@ function setUIBorderList(){
 	setUIGray();
 	setUIWhite();
 	setUIBlack();
+		
+	//put new colors here
+	setUIGold();
+	setUIWinterGreen();
+	setUIIceBlue();
+	setUILightBlue();
+	setUIMidnightBlue();
+	setUIHotPink();
+	setUIBloodRed();
 	
 	setUIClassicBlue();
 	setUIClassicRed();
 	setUIClassicGreen();
 	setUIClassicPurple();
-	setUIClassicYellow();	
+	setUIClassicYellow();
 }
 
 function setUIBlue() {
@@ -500,11 +509,74 @@ function setUIBlack() {
 	substituteLanguage("uiBlack", en, de, es, fr);
 }
 
+function setUIGold() {
+	var en = UI_GOLD_ENGLISH;
+	var de = UI_GOLD_DEUTCH;
+	var es = UI_GOLD_ESPANOL;
+	var fr = UI_GOLD_FRANCAIS;
+
+	substituteLanguage("uiGold", en, de, es, fr);
+}
+
+function setUIWinterGreen() {
+	var en = UI_WINTER_GREEN_ENGLISH;
+	var de = UI_WINTER_GREEN_DEUTCH;
+	var es = UI_WINTER_GREEN_ESPANOL;
+	var fr = UI_WINTER_GREEN_FRANCAIS;
+
+	substituteLanguage("uiWinterGreen", en, de, es, fr);
+}
+
+function setUIIceBlue() {
+	var en = UI_ICE_BLUE_ENGLISH;
+	var de = UI_ICE_BLUE_DEUTCH;
+	var es = UI_ICE_BLUE_ESPANOL;
+	var fr = UI_ICE_BLUE_FRANCAIS;
+
+	substituteLanguage("uiIceBlue", en, de, es, fr);
+}
+
+function setUILightBlue() {
+	var en = UI_LIGHT_BLUE_ENGLISH;
+	var de = UI_LIGHT_BLUE_DEUTCH;
+	var es = UI_LIGHT_BLUE_ESPANOL;
+	var fr = UI_LIGHT_BLUE_FRANCAIS;
+
+	substituteLanguage("uiLightBlue", en, de, es, fr);
+}
+
+function setUIMidnightBlue() {
+	var en = UI_MIDNIGHT_BLUE_ENGLISH;
+	var de = UI_MIDNIGHT_BLUE_DEUTCH;
+	var es = UI_MIDNIGHT_BLUE_ESPANOL;
+	var fr = UI_MIDNIGHT_BLUE_FRANCAIS;
+
+	substituteLanguage("uiMidnightBlue", en, de, es, fr);
+}
+
+function setUIHotPink() {
+	var en = UI_HOT_PINK_ENGLISH;
+	var de = UI_HOT_PINK_DEUTCH;
+	var es = UI_HOT_PINK_ESPANOL;
+	var fr = UI_HOT_PINK_FRANCAIS;
+
+	substituteLanguage("uiHotPink", en, de, es, fr);
+}
+
+function setUIBloodRed() {
+	var en = UI_BLOOD_RED_ENGLISH;
+	var de = UI_BLOOD_RED_DEUTCH;
+	var es = UI_BLOOD_RED_ESPANOL;
+	var fr = UI_BLOOD_RED_FRANCAIS;
+
+	substituteLanguage("uiBloodRed", en, de, es, fr);
+}
+
 function setUIClassicBlue() {
 	var en = UI_CLASSIC_BLUE_ENGLISH;
 	var de = UI_CLASSIC_BLUE_DEUTCH;
 	var es = UI_CLASSIC_BLUE_ESPANOL;
-	var fr = "Bleu Classique";
+	var fr = UI_CLASSIC_BLUE_FRANCAIS;
 
 	substituteLanguage("uiClassicBlue", en, de, es, fr);
 }
