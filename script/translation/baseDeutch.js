@@ -139,30 +139,38 @@ const UI_SCALE_DEUTCH					= "Skala";
 const UI_AUTHOR_DEUTCH				= "Autor";
 const UI_BORDER_DEUTCH				= "Grenze";
 
-const UI_BLUE_DEUTCH					= "Blau";
+const UI_BLUE_DEUTCH				= "Blau";
 const UI_RED_DEUTCH					= "Rot";
-const UI_GREEN_DEUTCH					= "Grün";
+const UI_GREEN_DEUTCH				= "Grün";
 const UI_PURPLE_DEUTCH				= "Lila";
 const UI_YELLOW_DEUTCH				= "Gelb";
 const UI_ORANGE_DEUTCH				= "Orange";
-const UI_BROWN_DEUTCH					= "Braun";
-const UI_PINK_DEUTCH					= "Hellrot";
-const UI_GRAY_DEUTCH					= "Grau";
-const UI_WHITE_DEUTCH					= "Weiß";
-const UI_BLACK_DEUTCH					= "Schwarz";
+const UI_BROWN_DEUTCH				= "Braun";
+const UI_PINK_DEUTCH				= "Hellrot";
+const UI_GRAY_DEUTCH				= "Grau";
+const UI_WHITE_DEUTCH				= "Weiß";
+const UI_BLACK_DEUTCH				= "Schwarz";
+
+const UI_GOLD_DEUTCH				= "Gold";
+const UI_WINTER_GREEN_DEUTCH		= "Wintergrün";
+const UI_ICE_BLUE_DEUTCH			= "Eisblau";
+const UI_LIGHT_BLUE_DEUTCH			= "Hellblau";
+const UI_MIDNIGHT_BLUE_DEUTCH		= "Mitternachtsblau";
+const UI_HOT_PINK_DEUTCH			= "Heißes Rosa";
+const UI_BLOOD_RED_DEUTCH			= "Blutrot";
 
 const UI_CLASSIC_DEUTCH				= "Klassisches"
 
-const UI_CLASSIC_BLUE_DEUTCH			= UI_CLASSIC_DEUTCH + SPACE + UI_BLUE_DEUTCH;
+const UI_CLASSIC_BLUE_DEUTCH		= UI_CLASSIC_DEUTCH + SPACE + UI_BLUE_DEUTCH;
 const UI_CLASSIC_RED_DEUTCH			= UI_CLASSIC_DEUTCH + SPACE + UI_RED_DEUTCH;
-const UI_CLASSIC_GREEN_DEUTCH			= UI_CLASSIC_DEUTCH + SPACE + UI_GREEN_DEUTCH;
+const UI_CLASSIC_GREEN_DEUTCH		= UI_CLASSIC_DEUTCH + SPACE + UI_GREEN_DEUTCH;
 const UI_CLASSIC_PURPLE_DEUTCH		= UI_CLASSIC_DEUTCH + SPACE + UI_PURPLE_DEUTCH;
 const UI_CLASSIC_YELLOW_DEUTCH		= UI_CLASSIC_DEUTCH + SPACE + UI_YELLOW_DEUTCH;
 
-const UI_TITLE_DEUTCH					= "Titel";
-const UI_SUB_TITLE_DEUTCH				= "Untertitel";
+const UI_TITLE_DEUTCH				= "Titel";
+const UI_SUB_TITLE_DEUTCH			= "Untertitel";
 
-const UI_MOVEMENT_DEUTCH					= "Bewegen";
+const UI_MOVEMENT_DEUTCH			= "Bewegen";
 const UI_ACTIONS_DEUTCH				= "Aktionen";
 
 const UI_BACKGROUND_DEUTCH			= "Hintergrund";

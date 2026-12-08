@@ -209,22 +209,30 @@ const UI_SCALE_ENGLISH				= "Scale";
 const UI_AUTHOR_ENGLISH				= "Author";
 const UI_BORDER_ENGLISH				= "Border";
 
-const UI_BLUE_ENGLISH					= "Blue";
-const UI_RED_ENGLISH					= "Red";
+const UI_BLUE_ENGLISH				= "Blue";
+const UI_RED_ENGLISH				= "Red";
 const UI_GREEN_ENGLISH				= "Green";
 const UI_PURPLE_ENGLISH				= "Purple";
 const UI_YELLOW_ENGLISH				= "Yellow";
 const UI_ORANGE_ENGLISH				= "Orange";
 const UI_BROWN_ENGLISH				= "Brown";
-const UI_PINK_ENGLISH					= "Pink";
-const UI_GRAY_ENGLISH					= "Gray";
+const UI_PINK_ENGLISH				= "Pink";
+const UI_GRAY_ENGLISH				= "Gray";
 const UI_WHITE_ENGLISH				= "White";
 const UI_BLACK_ENGLISH				= "Black";
 
-const UI_CLASSIC_ENGLISH				= "Classic"
+const UI_GOLD_ENGLISH				= "Gold";
+const UI_WINTER_GREEN_ENGLISH		= "Winter Green";
+const UI_ICE_BLUE_ENGLISH			= "Ice Blue";
+const UI_LIGHT_BLUE_ENGLISH			= "Light Blue";
+const UI_MIDNIGHT_BLUE_ENGLISH		= "Midnight Blue";
+const UI_HOT_PINK_ENGLISH			= "Hot Pink";
+const UI_BLOOD_RED_ENGLISH			= "Blood Red";
 
-const UI_CLASSIC_BLUE_ENGLISH			= UI_CLASSIC_ENGLISH + SPACE + UI_BLUE_ENGLISH;
-const UI_CLASSIC_RED_ENGLISH			= UI_CLASSIC_ENGLISH + SPACE + UI_RED_ENGLISH;
+const UI_CLASSIC_ENGLISH			= "Classic"
+
+const UI_CLASSIC_BLUE_ENGLISH		= UI_CLASSIC_ENGLISH + SPACE + UI_BLUE_ENGLISH;
+const UI_CLASSIC_RED_ENGLISH		= UI_CLASSIC_ENGLISH + SPACE + UI_RED_ENGLISH;
 const UI_CLASSIC_GREEN_ENGLISH		= UI_CLASSIC_ENGLISH + SPACE + UI_GREEN_ENGLISH;
 const UI_CLASSIC_PURPLE_ENGLISH		= UI_CLASSIC_ENGLISH + SPACE + UI_PURPLE_ENGLISH;
 const UI_CLASSIC_YELLOW_ENGLISH		= UI_CLASSIC_ENGLISH + SPACE + UI_YELLOW_ENGLISH;
@@ -232,15 +240,15 @@ const UI_CLASSIC_YELLOW_ENGLISH		= UI_CLASSIC_ENGLISH + SPACE + UI_YELLOW_ENGLIS
 const UI_TITLE_ENGLISH				= "Title";
 const UI_SUB_TITLE_ENGLISH			= "Sub-Title";
 
-const UI_MOVEMENT_ENGLISH					= "Move";
-const UI_ACTIONS_ENGLISH				= "Actions";
+const UI_MOVEMENT_ENGLISH			= "Move";
+const UI_ACTIONS_ENGLISH			= "Actions";
 
 const UI_BACKGROUND_ENGLISH			= "Background";
 
-const UI_TRANSPARENT_ENGLISH			= "Transparent";
+const UI_TRANSPARENT_ENGLISH		= "Transparent";
 const UI_AVATAR_ENGLISH				= "Avatar";
 
-const UI_DEFAULT_ENGLISH				= "Default";
+const UI_DEFAULT_ENGLISH			= "Default";
 const UI_REMOTE_ENGLISH				= "Remote";
 const UI_LOCAL_ENGLISH				= "Local";
 

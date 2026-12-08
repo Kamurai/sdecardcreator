@@ -140,22 +140,30 @@ const UI_SCALE_ESPANOL				= "Escala";
 const UI_AUTHOR_ESPANOL				= "Autor";
 const UI_BORDER_ESPANOL				= "Borde";
 
-const UI_BLUE_ESPANOL					= "Azul";
-const UI_RED_ESPANOL					= "Rojo";
+const UI_BLUE_ESPANOL				= "Azul";
+const UI_RED_ESPANOL				= "Rojo";
 const UI_GREEN_ESPANOL				= "Verde";
 const UI_PURPLE_ESPANOL				= "Púrpura";
 const UI_YELLOW_ESPANOL				= "Gelb";
 const UI_ORANGE_ESPANOL				= "Naranja";
 const UI_BROWN_ESPANOL				= "Marrón";
-const UI_PINK_ESPANOL					= "Rojo claro";
-const UI_GRAY_ESPANOL					= "Gris";
+const UI_PINK_ESPANOL				= "Rojo claro";
+const UI_GRAY_ESPANOL				= "Gris";
 const UI_WHITE_ESPANOL				= "Blanco";
 const UI_BLACK_ESPANOL				= "Negro";
 
-const UI_CLASSIC_ESPANOL				= "Clásico"
+const UI_GOLD_ESPANOL				= "Oro";
+const UI_WINTER_GREEN_ESPANOL		= "Verde Invierno";
+const UI_ICE_BLUE_ESPANOL			= "Azul Hielo";
+const UI_LIGHT_BLUE_ESPANOL			= "Azul Claro";
+const UI_MIDNIGHT_BLUE_ESPANOL		= "Azul Medianoche";
+const UI_HOT_PINK_ESPANOL			= "Rosa Fuerte";
+const UI_BLOOD_RED_ESPANOL			= "Rojo Sangre";
 
-const UI_CLASSIC_BLUE_ESPANOL			= UI_BLUE_ESPANOL 	+ SPACE + UI_CLASSIC_ESPANOL;
-const UI_CLASSIC_RED_ESPANOL			= UI_RED_ESPANOL 	+ SPACE + UI_CLASSIC_ESPANOL;
+const UI_CLASSIC_ESPANOL			= "Clásico"
+
+const UI_CLASSIC_BLUE_ESPANOL		= UI_BLUE_ESPANOL 	+ SPACE + UI_CLASSIC_ESPANOL;
+const UI_CLASSIC_RED_ESPANOL		= UI_RED_ESPANOL 	+ SPACE + UI_CLASSIC_ESPANOL;
 const UI_CLASSIC_GREEN_ESPANOL		= UI_GREEN_ESPANOL 	+ SPACE + UI_CLASSIC_ESPANOL;
 const UI_CLASSIC_PURPLE_ESPANOL		= UI_PURPLE_ESPANOL + SPACE + UI_CLASSIC_ESPANOL;
 const UI_CLASSIC_YELLOW_ESPANOL		= UI_YELLOW_ESPANOL + SPACE + UI_CLASSIC_ESPANOL;
@@ -163,8 +171,8 @@ const UI_CLASSIC_YELLOW_ESPANOL		= UI_YELLOW_ESPANOL + SPACE + UI_CLASSIC_ESPANO
 const UI_TITLE_ESPANOL				= "Título";
 const UI_SUB_TITLE_ESPANOL			= "Subtitular";
 
-const UI_MOVEMENT_ESPANOL					= "Movimiento";
-const UI_ACTIONS_ESPANOL				= "Comportamiento";
+const UI_MOVEMENT_ESPANOL			= "Movimiento";
+const UI_ACTIONS_ESPANOL			= "Comportamiento";
 
 const UI_BACKGROUND_ESPANOL			= "Fondo";
 
