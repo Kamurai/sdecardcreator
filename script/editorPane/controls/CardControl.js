@@ -67,6 +67,14 @@ function CardControl(){
 			'<option value="white" class="uiWhite">White</option>'+
 			'<option value="black" class="uiBlack">Black</option>'+
 			
+			'<option value="gold" class="uiGold">Gold</option>'+
+			'<option value="winterGreen" class="uiWinterGreen">Winter Green</option>'+
+			'<option value="iceBlue" class="uiIceBlue">Ice Blue</option>'+
+			'<option value="lightBlue" class="uiLightBlue">Light Blue</option>'+
+			'<option value="midnightBlue" class="uiMidnightBlue">Midnight Blue</option>'+
+			'<option value="hotPink" class="uiHotpink">Hot Pink</option>'+
+			'<option value="bloodRed" class="uiBloodRed">Blood Red</option>'+
+			
 			'<option value="classicBlue" class="uiClassicBlue">Classic Blue</option>'+
 			'<option value="classicRed" class="uiClassicRed">Classic Red</option>'+
   			'<option value="classicGreen" class="uiClassicGreen">Classic Green</option>'+

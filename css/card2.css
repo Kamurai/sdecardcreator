@@ -1289,6 +1289,34 @@ span.dice.star{
 	background: radial-gradient(ellipse at center, black 23%, black 79%, white 100%);
 }
 
+.card.hero.lightBlue, .card.pet.lightBlue, .card.monster.lightBlue, .lightBlue{
+	background: radial-gradient(ellipse at center, #0c73b8 23%, #0c73b8 79%, black 100%);
+}
+
+.card.hero.iceBlue, .card.pet.iceBlue, .card.monster.iceBlue, .iceBlue{
+	background: radial-gradient(ellipse at center, #4a91a7 23%, #4a91a7 79%, black 100%);
+}
+
+.card.hero.gold, .card.pet.gold, .card.monster.gold, .gold{
+	background: radial-gradient(ellipse at center, #71862a 23%, #71862a 79%, black 100%);
+}
+
+.card.hero.bloodRed, .card.pet.bloodRed, .card.monster.bloodRed, .bloodRed{
+	background: radial-gradient(ellipse at center, #a11d24 23%, #a11d24 79%, black 100%);
+}
+
+.card.hero.hotPink, .card.pet.hotPink, .card.monster.hotPink, .hotPink{
+	background: radial-gradient(ellipse at center, #ee14d2 23%, #ee14d2 79%, black 100%);
+}
+
+.card.hero.winterGreen, .card.pet.winterGreen, .card.monster.winterGreen, .winterGreen{
+	background: radial-gradient(ellipse at center, #a2c990 23%, #a2c990 79%, black 100%);
+}
+
+.card.hero.midnightBlue, .card.pet.midnightBlue, .card.monster.midnightBlue, .midnightBlue{
+	background: radial-gradient(ellipse at center, #1b223e 23%, #1b223e 79%, black 100%);
+}
+
 .card.hero .front, .card.pet .front{
 	background-image:url('image/border-gold.png');
 }
