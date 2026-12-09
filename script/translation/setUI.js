@@ -1201,6 +1201,8 @@ function setUILanguageControlDexterityDEX() {
 function setUIAbilityTypeList() {
 	setUIAttack();
 	setUISupport();
+	setUIReaction();
+	
 	setUIOffensivePotion();
 	setUISupportPotion();
 	setUIEmergencyPotion();
@@ -1229,6 +1231,15 @@ function setUISupport() {
 	var fr = UI_SUPPORT_FRANCAIS;
 
 	substituteLanguage("uiSupport", en, de, es, fr);
+}
+
+function setUIReaction() {
+	var en = UI_REACTION_ENGLISH;
+	var de = UI_REACTION_DEUTCH;
+	var es = UI_REACTION_ESPANOL;
+	var fr = UI_REACTION_FRANCAIS;
+
+	substituteLanguage("uiReactionCost", en, de, es, fr);
 }
 
 function setUIOffensivePotion() {

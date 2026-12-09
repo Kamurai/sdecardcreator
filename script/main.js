@@ -132,10 +132,10 @@ function stripModFromKeywords() {
 	stripModFromKeywordsByTarget('reactionMod');
 	stripModFromKeywordsByTarget('moveMod');
 	stripModFromKeywordsByTarget('potionMod');
-	stripModFromKeywordsByTarget('soulblood');
+	stripModFromKeywordsByTarget('soulbloodMod');
 	stripModFromKeywordsByTarget('shieldMod');
 	stripModFromKeywordsByTarget('heartMod');
-	stripModFromKeywordsByTarget('lifeblood');
+	stripModFromKeywordsByTarget('lifebloodMod');
 }
 
 function stripModFromKeywordsByTarget(target) {

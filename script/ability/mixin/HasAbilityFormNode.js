@@ -33,7 +33,8 @@ function HasAbilityFormNode(){
     '<div class="displayInline"><span class="uiType">Type</span> <select name="costType">'+
     '<option value="attack" class="uiAttack">Attack</option>'+
     '<option value="support" class="uiSupport">Support</option>'+
-    '<option value="offensePotion" class="uiOffensePotion">Offense Potion</option>'+
+	'<option value="reactionCost" class="uiReactionCost">Reaction</option>'+
+	'<option value="offensePotion" class="uiOffensePotion">Offense Potion</option>'+
     '<option value="supportPotion" class="uiSupportPotion">Support Potion</option>'+
     '<option value="emergencyPotion" class="uiEmergencyPotion">Emergency Potion</option>'+
     '<option value="special" class="uiSpecial">Special</option>'+

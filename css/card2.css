@@ -802,9 +802,9 @@ span.dice.star{
 .card span.reactionMod,
 .card span.moveMod,
 .card span.heartMod,
-.card span.lifeblood,
+.card span.lifebloodMod,
 .card span.potionMod,
-.card span.soulblood,
+.card span.soulbloodMod,
 .card span.shieldMod{
 	width:40px;
 	height:37px;
@@ -1399,6 +1399,11 @@ span.dice.star{
 
 .card .ability .cost.attack{
 	background: url("image/buttons/attackButton.png") no-repeat;
+	background-size:45px 37px;
+}
+
+.card .ability .cost.reactionCost{
+	background: url("image/buttons/ReactionButton.png") no-repeat;
 	background-size:45px 37px;
 }
 
