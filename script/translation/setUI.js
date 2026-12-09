@@ -1559,6 +1559,7 @@ function setUIModifiersGroup(){
 	setUILanguageLegendLifeBlood();
 	setUILanguageLegendPotion();
 	setUILanguageLegendSoulblood();
+	setUILanguageLegendReactionPotion();
 }
 
 function setUIModifiers() {
@@ -1676,6 +1677,15 @@ function setUILanguageLegendSoulblood() {
 	var fr = UI_LEGEND_SOULBLOOD_FRANCAIS;
 
 	substituteLanguage("legendSoulblood", en, de, es, fr);
+}
+
+function setUILanguageLegendReactionPotion() {
+	var en = UI_LEGEND_REACTION_POTION_ENGLISH;
+	var de = UI_LEGEND_REACTION_POTION_DEUTCH;
+	var es = UI_LEGEND_REACTION_POTION_ESPANOL;
+	var fr = UI_LEGEND_REACTION_POTION_FRANCAIS;
+
+	substituteLanguage("legendReactionPotion", en, de, es, fr);
 }
 
 function setUIStatusesGroup(){

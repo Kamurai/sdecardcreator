@@ -133,6 +133,7 @@ function stripModFromKeywords() {
 	stripModFromKeywordsByTarget('moveMod');
 	stripModFromKeywordsByTarget('potionMod');
 	stripModFromKeywordsByTarget('soulbloodMod');
+	stripModFromKeywordsByTarget('reactionPotionMod');
 	stripModFromKeywordsByTarget('shieldMod');
 	stripModFromKeywordsByTarget('heartMod');
 	stripModFromKeywordsByTarget('lifebloodMod');

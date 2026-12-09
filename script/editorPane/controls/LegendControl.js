@@ -61,6 +61,7 @@ function LegendControl(){
 							'<li class="legendLifeblood">'+UI_LEGEND_LIFEBLOOD_ENGLISH+'</li>'+
 							'<li class="legendPotion">'+UI_LEGEND_POTION_ENGLISH+'</li>'+
 							'<li class="legendSoulblood">'+UI_LEGEND_SOULBLOOD_ENGLISH+'</li>'+
+							'<li class="legendReactionPotion">'+UI_LEGEND_REACTION_POTION_ENGLISH+'</li>'+
 						'</ul>'+
 					'</div>'+
 				'</div>'+

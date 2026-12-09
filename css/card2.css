@@ -805,6 +805,7 @@ span.dice.star{
 .card span.lifebloodMod,
 .card span.potionMod,
 .card span.soulbloodMod,
+.card span.reactionPotionMod,
 .card span.shieldMod{
 	width:40px;
 	height:37px;
@@ -943,6 +944,12 @@ span.dice.star{
 
 .card span.soulbloodMod{
 	background:url('image/potion/soulblood.png') no-repeat 0px 3px;
+	background-size:40px 30px;
+	height: 30px;
+}
+
+.card span.reactionPotionMod{
+	background:url('image/potion/emergencyPotion3.png') no-repeat 0px 3px;
 	background-size:40px 30px;
 	height: 30px;
 }

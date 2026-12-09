@@ -22,19 +22,20 @@ const DIE_BROWN_ESPANOL		= "O";
 const DIE_PINK_ESPANOL		= "S";
 const DIE_WHITE_ESPANOL		= "L";
 
-const SYMBOL_SWORD_ESPANOL		= "CC";
+const SYMBOL_SWORD_ESPANOL			 = "CC";
 //const SYMBOL_ARMOR_ESPANOL		= "AC";
-const SYMBOL_MAGIC_ESPANOL		= "MA";
-const SYMBOL_MISSILE_ESPANOL	= "DI";
-const SYMBOL_RANGE_ESPANOL		= "AL";
-const SYMBOL_MOVEMENT_ESPANOL	= "MO";
-const SYMBOL_ACTION_ESPANOL		= "AC";
-const SYMBOL_REACTION_ESPANOL	= "RE";
-const SYMBOL_HEART_ESPANOL		= "HE";
-const SYMBOL_LIFEBLOOD_ESPANOL	= "SV";
-const SYMBOL_SHIELD_ESPANOL		= "EC";
-const SYMBOL_POTION_ESPANOL		= "PO";
-const SYMBOL_SOULBLOOD_ESPANOL	= "SA";
+const SYMBOL_MAGIC_ESPANOL			 = "MA";
+const SYMBOL_MISSILE_ESPANOL		 = "DI";
+const SYMBOL_RANGE_ESPANOL			 = "AL";
+const SYMBOL_MOVEMENT_ESPANOL		 = "MO";
+const SYMBOL_ACTION_ESPANOL			 = "AC";
+const SYMBOL_REACTION_ESPANOL		 = "RE";
+const SYMBOL_HEART_ESPANOL			 = "HE";
+const SYMBOL_LIFEBLOOD_ESPANOL		 = "SV";
+const SYMBOL_SHIELD_ESPANOL			 = "EC";
+const SYMBOL_POTION_ESPANOL			 = "PO";
+const SYMBOL_SOULBLOOD_ESPANOL		 = "SA";
+const SYMBOL_REACTION_POTION_ESPANOL = "RP";
 
 const SYMBOL_AUGMENT_ESPANOL		= "AUMENTO";
 const SYMBOL_DANGEROUS_ESPANOL		= "PELIGROSO";
@@ -106,7 +107,7 @@ const REG_EX_SYMBOL_ESPANOL 	= /\b(AUMENTO|ESTRAGO|MALEFICIO|FUEGO|DERRIBO|HIELO
 const REG_EX_IMMUNITY_ESPANOL = /\b(INMUNEAESTRAGO|INMUNEAMALEFICIO|INMUNEAFUEGO|INMUNEADERRIBO|INMUNEAHIELO|INMUNEAINMOVIL|INMUNEAVENENO|INMUNEARALENTIZAR|INMUNEATODO)\b/g;
 const REG_EX_AFFINITY_ESPANOL = /\b(AFINIDADATODO|AMATISTA|AMATISTACITRINO|AMATISTAESMERALDA|AMATISTARUBI|AMATISTAZAFIRO|CITRINO|CITRINOAMATISTA|CITRINOESMERALDA|CITRINORUBI|CITRINOZAFIRO|ESMERALDA|ESMERALDAAMATISTA|ESMERALDACITRINO|ESMERALDARUBI|ESMERALDAZAFIRO|RUBI|RUBIAMATISTA|RUBICITRINO|RUBIESMERALDA|RUBIZAFIRO|ZAFIRO|ZAFIROAMATISTA|ZAFIROCITRINO|ZAFIROESMERALDA|ZAFIRORUBI)\b/g;
 const REG_EX_STAT_ESPANOL 	= /\b(FUE|ARM|VOL|DES)\b/g;
-const REG_EX_DIE_ESPANOL 		= /(([+-]?[0-9]+)(AL|[ARVIMNGOSL]|ES|CC|DI|MA|AC|RE|MO|HE|SV|EC|PO|SA))\b/g;
+const REG_EX_DIE_ESPANOL 		= /(([+-]?[0-9]+)(AL|[ARVIMNGOSL]|ES|CC|DI|MA|AC|RE|MO|HE|SV|EC|PO|SA|PR))\b/g;
 
 const UI_SAVE_ESPANOL					= "Ahorrar";
 const UI_LOAD_ESPANOL					= "Carga";
@@ -248,21 +249,21 @@ const UI_LC_WILLPOWER_ESPANOL	= UI_WILLPOWER_ESPANOL	+ COLON_SPACE	+ STAT_WILL_E
 const UI_LC_DEXTERITY_ESPANOL	= UI_DEXTERITY_ESPANOL	+ COLON_SPACE	+ STAT_DEX_ESPANOL;
 
 const UI_ATTACK_ESPANOL				= "Ataque";
-const UI_SUPPORT_ESPANOL				= "Apoyo";
-const UI_OFFENSIVE_POTION_ESPANOL		= "Poción ofensiva";
-const UI_SUPORT_POTION_ESPANOL		= "Poción de apoyo";
-const UI_EMERGENCY_POTION_ESPANOL		= "Poción de emergencia";
-const UI_SPECIAL_ESPANOL				= "Especial";
+const UI_SUPPORT_ESPANOL			= "Apoyo";
+const UI_OFFENSIVE_POTION_ESPANOL	= "Poción Ofensiva";
+const UI_SUPORT_POTION_ESPANOL		= "Poción de Apoyo";
+const UI_EMERGENCY_POTION_ESPANOL	= "Poción de Emergencia";
+const UI_SPECIAL_ESPANOL			= "Especial";
 const UI_ARCADE_ESPANOL				= "Arcada";
-const UI_LIST_ARCADE_ESPANOL			= "---"+UI_ARCADE_ESPANOL+"---";
-const UI_SIGNATURE_ATTACK_ESPANOL		= "Ataque característico";
+const UI_LIST_ARCADE_ESPANOL		= "---"+UI_ARCADE_ESPANOL+"---";
+const UI_SIGNATURE_ATTACK_ESPANOL	= "Ataque característico";
 const UI_SIGNATURE_SUPPORT_ESPANOL	= "Soporte de firma";
 const UI_OVERCHARGE_ATTACK_ESPANOL	= "Ataque de sobrecarga";
 const UI_OVERCHARGE_SUPPORT_ESPANOL	= "Soporte de sobrecarga";
-const UI_COST_ESPANOL					= "Costo";
-const UI_NAME_ESPANOL					= "Nombre";
+const UI_COST_ESPANOL				= "Costo";
+const UI_NAME_ESPANOL				= "Nombre";
 const UI_DEFINITION_ESPANOL			= "Definición";
-const UI_ADD_ABILITY_ESPANOL			= "Agregar habilidad";
+const UI_ADD_ABILITY_ESPANOL		= "Agregar habilidad";
 
 const UI_DUPLICATE_CARD_ESPANOL	= "Duplicar Carte";
 const UI_MOVE_CARD_UP_ESPANOL		= "Mover tarjeta hacia arriba";
@@ -275,19 +276,20 @@ const UI_STATUSES_ESPANOL		= "Estados";
 const UI_IMMUNITIES_ESPANOL		= "Inmunidades";
 const UI_AFFINITIES_ESPANOL		= "Afinidades";
 
-const UI_STAR_ESPANOL			= "Estrella";
-const UI_MELEE_ESPANOL			= "Cuerpo a Cuerpo";
-const UI_MISSILE_ESPANOL		= "Distancia";
-const UI_MAGIC_ESPANOL			= "Magico";
-const UI_RANGE_ESPANOL			= "Alcance";
-const UI_ACTION_ESPANOL			= "Accion";
-const UI_REACTION_ESPANOL		= "Reacción";
+const UI_STAR_ESPANOL				= "Estrella";
+const UI_MELEE_ESPANOL				= "Cuerpo a Cuerpo";
+const UI_MISSILE_ESPANOL			= "Distancia";
+const UI_MAGIC_ESPANOL				= "Magico";
+const UI_RANGE_ESPANOL				= "Alcance";
+const UI_ACTION_ESPANOL				= "Accion";
+const UI_REACTION_ESPANOL			= "Reacción";
 //const UI_MOVEMENT_ESPANOL			= "Movimiento";
-const UI_SHIELD_ESPANOL			= "Escudo";
-const UI_HEART_ESPANOL			= "Herida";
-const UI_LIFEBLOOD_ESPANOL		= "Sangre de Vida";
-const UI_POTION_ESPANOL			= "Pocion";
-const UI_SOULBLOOD_ESPANOL		= "Sangre del Alma";
+const UI_SHIELD_ESPANOL				= "Escudo";
+const UI_HEART_ESPANOL				= "Herida";
+const UI_LIFEBLOOD_ESPANOL			= "Sangre de Vida";
+const UI_POTION_ESPANOL				= "Pocion";
+const UI_SOULBLOOD_ESPANOL			= "Sangre del Alma";
+const UI_REACTION_POTION_ESPANOL	= "Poción de Reacción";
 
 const UI_LEGEND_ESPANOL			= "Leyenda";
 const UI_LEGEND_STAR_ESPANOL	= UI_STAR_ESPANOL	+ COLON_SPACE_ONE + DIE_STAR_ESPANOL;
@@ -556,8 +558,9 @@ function replaceEspanolStats(re, text) {
         c+="potionMod";
       }else if(p3===SYMBOL_SOULBLOOD_ESPANOL){
         c+="soulbloodMod";
-      }
-	  
+      }else if(p3===SYMBOL_REACTION_POTION_ESPANOL){
+        c+="reactionPotionMod";
+      }	  
       return '<span class="'+c+'">'+(p2==='0'?'&nbsp;':p2)+'</span>';
     });
 }
