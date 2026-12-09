@@ -21,16 +21,20 @@ const DIE_BROWN_FRANCAIS	= "M";
 const DIE_PINK_FRANCAIS		= "S";
 const DIE_WHITE_FRANCAIS	= "L";
 
-const SYMBOL_SWORD_FRANCAIS		= "SW";
-const SYMBOL_ARMOR_FRANCAIS		= "AC";
-const SYMBOL_MAGIC_FRANCAIS		= "MA";
-const SYMBOL_MISSILE_FRANCAIS	= "MI";
-const SYMBOL_RANGE_FRANCAIS		= "RG";
-const SYMBOL_MOVEMENT_FRANCAIS	= "MO";
-const SYMBOL_ACTION_FRANCAIS	= "AC";
-const SYMBOL_HEART_FRANCAIS		= "HE";
-const SYMBOL_SHIELD_FRANCAIS	= "SH";
-const SYMBOL_POTION_FRANCAIS	= "PO";
+const SYMBOL_SWORD_FRANCAIS			  = "SW";
+//const SYMBOL_ARMOR_FRANCAIS		= "AC";
+const SYMBOL_MAGIC_FRANCAIS			  = "MA";
+const SYMBOL_MISSILE_FRANCAIS		  = "MI";
+const SYMBOL_RANGE_FRANCAIS			  = "RG";
+const SYMBOL_MOVEMENT_FRANCAIS		  = "MO";
+const SYMBOL_ACTION_FRANCAIS		  = "AC";
+const SYMBOL_REACTION_FRANCAIS		  = "RE";
+const SYMBOL_HEART_FRANCAIS			  = "HE";
+const SYMBOL_LIFEBLOOD_FRANCAIS		  = "SV";
+const SYMBOL_SHIELD_FRANCAIS		  = "SH";
+const SYMBOL_POTION_FRANCAIS		  = "PO";
+const SYMBOL_SOULBLOOD_FRANCAIS		  = "SA";
+const SYMBOL_REACTION_POTION_FRANCAIS = "RP";
 
 const SYMBOL_AUGMENT_FRANCAIS	= "AUGMENTER";
 const SYMBOL_DANGEROUS_FRANCAIS	= "DANGEREUX";
@@ -102,7 +106,7 @@ const REG_EX_SYMBOL_FRANCAIS 	= /\b(AUGMENT|BANE|HEX|FIRE|KNOCKDOWN|ICE|IMMOBILE
 const REG_EX_IMMUNITY_FRANCAIS 	= /\b(IMMUNEBANE|IMMUNEHEX|IMMUNEFIRE|IMMUNEKNOCKDOWN|IMMUNEICE|IMMUNEIMMOBILE|IMMUNEPOISON|IMMUNESLOW|IMMUNEALL)\b/g;
 const REG_EX_AFFINITY_FRANCAIS 	= /\b(ALLAFFINITY|AMETHYST|AMETHYSTCITRINE|AMETHYSTEMERALD|AMETHYSTRUBY|AMETHYSTSAPPHIRE|CITRINE|CITRINEAMETHYST|CITRINEEMERALD|CITRINERUBY|CITRINESAPPHIRE|EMERALD|EMERALDAMETHYST|EMERALDCITRINE|EMERALDRUBY|EMERALDSAPPHIRE|RUBY|RUBYAMETHYST|RUBYCITRINE|RUBYEMERALD|RUBYSAPPHIRE|SAPPHIRE|SAPPHIREAMETHYST|SAPPHIRECITRINE|SAPPHIREEMERALD|SAPPHIRERUBY)\b/g;
 const REG_EX_STAT_FRANCAIS 		= /\b(FOR|ARM|VOL|DEX)\b/g;
-const REG_EX_DIE_FRANCAIS 		= /(([+-]?[0-9]+)(RG|[BREJVONMSL]|ST|SW|MI|MA|AC|MO|HE|SH|PO))\b/g;
+const REG_EX_DIE_FRANCAIS 		= /(([+-]?[0-9]+)(RG|[BREJVONMSL]|ST|SW|MI|MA|AC|RE|MO|HE|SV|SH|PO|SA|PR))\b/g;
 
 const UI_SAVE_FRANCAIS				= "Sauvegarder";
 const UI_LOAD_FRANCAIS				= "Charger";
@@ -172,6 +176,7 @@ const UI_SUB_TITLE_FRANCAIS			= "Sous-titre";
 
 const UI_MOVEMENT_FRANCAIS				= "Mouvement";
 const UI_ACTIONS_FRANCAIS				= "Actes";
+const UI_REACTIONS_FRANCAIS				= "Réactions";
 
 const UI_BACKGROUND_FRANCAIS			= "Arrière-plan";
 
@@ -260,49 +265,57 @@ const UI_DEFINITION_FRANCAIS			= "Définition";
 const UI_ADD_ABILITY_FRANCAIS			= "Ajouter une capacité";
 
 const UI_DUPLICATE_CARD_FRANCAIS	= "Carte en double";
-const UI_MOVE_CARD_UP_FRANCAIS	= "Déplacer la carte vers le haut";
+const UI_MOVE_CARD_UP_FRANCAIS		= "Déplacer la carte vers le haut";
 const UI_MOVE_CARD_DOWN_FRANCAIS	= "Déplacer la carte vers le bas";
 const UI_DELETE_CARD_FRANCAIS		= "Supprimer la carte";
 
-const UI_DICE_TYPES_FRANCAIS		= "Types de dés";
+const UI_DICE_TYPES_FRANCAIS	= "Types de dés";
 const UI_MODIFIERS_FRANCAIS		= "Modificateurs";
 const UI_STATUSES_FRANCAIS		= "Statuts";
-const UI_IMMUNITIES_FRANCAIS		= "Immunités";
-const UI_AFFINITIES_FRANCAIS		= "Affinités";
+const UI_IMMUNITIES_FRANCAIS	= "Immunités";
+const UI_AFFINITIES_FRANCAIS	= "Affinités";
 
-const UI_STAR_FRANCAIS			= "Étoile";
-const UI_MELEE_FRANCAIS			= "Mêlée";
+const UI_STAR_FRANCAIS				= "Étoile";
+const UI_MELEE_FRANCAIS				= "Mêlée";
 const UI_MISSILE_FRANCAIS			= "Missile";
-const UI_MAGIC_FRANCAIS			= "Magie";
-const UI_RANGE_FRANCAIS			= "Gamme";
+const UI_MAGIC_FRANCAIS				= "Magie";
+const UI_RANGE_FRANCAIS				= "Gamme";
 const UI_ACTION_FRANCAIS			= "Action";
+const UI_REACTION_FRANCAIS			= "Réaction";
 //const UI_MOVEMENT_FRANCAIS			= "Mouvement";
 const UI_SHIELD_FRANCAIS			= "Bouclier";
-const UI_HEART_FRANCAIS			= "Cœur";
+const UI_HEART_FRANCAIS				= "Cœur";
+const UI_LIFEBLOOD_FRANCAIS			= "Cœur";
 const UI_POTION_FRANCAIS			= "Potion";
+const UI_SOULBLOOD_FRANCAIS			= "Sang d'Âme";
+const UI_REACTION_POTION_FRANCAIS	= "Potion de Réaction";
 
-const UI_LEGEND_FRANCAIS			= "Légende";
-const UI_LEGEND_STAR_FRANCAIS		= UI_STAR_FRANCAIS		+ COLON_SPACE_ONE + DIE_STAR_FRANCAIS;
-const UI_LEGEND_BLUE_FRANCAIS		= UI_BLUE_FRANCAIS		+ COLON_SPACE_ONE + DIE_BLUE_FRANCAIS;
-const UI_LEGEND_RED_FRANCAIS		= UI_RED_FRANCAIS		+ COLON_SPACE_ONE + DIE_RED_FRANCAIS;
+const UI_LEGEND_FRANCAIS		= "Légende";
+const UI_LEGEND_STAR_FRANCAIS	= UI_STAR_FRANCAIS		+ COLON_SPACE_ONE + DIE_STAR_FRANCAIS;
+const UI_LEGEND_BLUE_FRANCAIS	= UI_BLUE_FRANCAIS		+ COLON_SPACE_ONE + DIE_BLUE_FRANCAIS;
+const UI_LEGEND_RED_FRANCAIS	= UI_RED_FRANCAIS		+ COLON_SPACE_ONE + DIE_RED_FRANCAIS;
 const UI_LEGEND_GREEN_FRANCAIS	= UI_GREEN_FRANCAIS		+ COLON_SPACE_ONE + DIE_GREEN_FRANCAIS;
 const UI_LEGEND_YELLOW_FRANCAIS	= UI_YELLOW_FRANCAIS	+ COLON_SPACE_ONE + DIE_YELLOW_FRANCAIS;
 const UI_LEGEND_PURPLE_FRANCAIS	= UI_PURPLE_FRANCAIS	+ COLON_SPACE_ONE + DIE_PURPLE_FRANCAIS;
 const UI_LEGEND_ORANGE_FRANCAIS	= UI_ORANGE_FRANCAIS	+ COLON_SPACE_ONE + DIE_ORANGE_FRANCAIS;
-const UI_LEGEND_BLACK_FRANCAIS	= UI_BLACK_FRANCAIS	+ COLON_SPACE_ONE + DIE_BLACK_FRANCAIS;
-const UI_LEGEND_BROWN_FRANCAIS	= UI_BROWN_FRANCAIS	+ COLON_SPACE_ONE + DIE_BROWN_FRANCAIS;
-const UI_LEGEND_PINK_FRANCAIS	= UI_PINK_FRANCAIS	+ COLON_SPACE_ONE + DIE_PINK_FRANCAIS;
-const UI_LEGEND_WHITE_FRANCAIS	= UI_WHITE_FRANCAIS	+ COLON_SPACE_ONE + DIE_WHITE_FRANCAIS;
+const UI_LEGEND_BLACK_FRANCAIS	= UI_BLACK_FRANCAIS		+ COLON_SPACE_ONE + DIE_BLACK_FRANCAIS;
+const UI_LEGEND_BROWN_FRANCAIS	= UI_BROWN_FRANCAIS		+ COLON_SPACE_ONE + DIE_BROWN_FRANCAIS;
+const UI_LEGEND_PINK_FRANCAIS	= UI_PINK_FRANCAIS		+ COLON_SPACE_ONE + DIE_PINK_FRANCAIS;
+const UI_LEGEND_WHITE_FRANCAIS	= UI_WHITE_FRANCAIS		+ COLON_SPACE_ONE + DIE_WHITE_FRANCAIS;
 
-const UI_LEGEND_MELEE_FRANCAIS	= UI_MELEE_FRANCAIS		+ COLON_SPACE_ONE + SYMBOL_SWORD_FRANCAIS;
-const UI_LEGEND_MISSILE_FRANCAIS	= UI_MISSILE_FRANCAIS	+ COLON_SPACE_ONE + SYMBOL_MISSILE_FRANCAIS;
-const UI_LEGEND_MAGIC_FRANCAIS	= UI_MAGIC_FRANCAIS		+ COLON_SPACE_ONE + SYMBOL_MAGIC_FRANCAIS;
-const UI_LEGEND_RANGE_FRANCAIS	= UI_RANGE_FRANCAIS		+ COLON_SPACE_ONE + SYMBOL_RANGE_FRANCAIS;
-const UI_LEGEND_ACTION_FRANCAIS	= UI_ACTION_FRANCAIS	+ COLON_SPACE_ONE + SYMBOL_ACTION_FRANCAIS;
-const UI_LEGEND_MOVEMENT_FRANCAIS		= UI_MOVEMENT_FRANCAIS		+ COLON_SPACE_ONE + SYMBOL_MOVEMENT_FRANCAIS;
-const UI_LEGEND_SHIELD_FRANCAIS	= UI_SHIELD_FRANCAIS	+ COLON_SPACE_ONE + SYMBOL_SHIELD_FRANCAIS;
-const UI_LEGEND_HEART_FRANCAIS	= UI_HEART_FRANCAIS		+ COLON_SPACE_ONE + SYMBOL_HEART_FRANCAIS;
-const UI_LEGEND_POTION_FRANCAIS	= UI_POTION_FRANCAIS	+ COLON_SPACE_ONE + SYMBOL_POTION_FRANCAIS;
+const UI_LEGEND_MELEE_FRANCAIS			 = UI_MELEE_FRANCAIS			  + COLON_SPACE_ONE + SYMBOL_SWORD_FRANCAIS;
+const UI_LEGEND_MISSILE_FRANCAIS		 = UI_MISSILE_FRANCAIS		  + COLON_SPACE_ONE + SYMBOL_MISSILE_FRANCAIS;
+const UI_LEGEND_MAGIC_FRANCAIS			 = UI_MAGIC_FRANCAIS			  + COLON_SPACE_ONE + SYMBOL_MAGIC_FRANCAIS;
+const UI_LEGEND_RANGE_FRANCAIS			 = UI_RANGE_FRANCAIS			  + COLON_SPACE_ONE + SYMBOL_RANGE_FRANCAIS;
+const UI_LEGEND_ACTION_FRANCAIS			 = UI_ACTION_FRANCAIS		  + COLON_SPACE_ONE + SYMBOL_ACTION_FRANCAIS;
+const UI_LEGEND_REACTION_FRANCAIS		 = UI_REACTION_FRANCAIS		  + COLON_SPACE_ONE + SYMBOL_REACTION_FRANCAIS;
+const UI_LEGEND_MOVEMENT_FRANCAIS		 = UI_MOVEMENT_FRANCAIS		  + COLON_SPACE_ONE + SYMBOL_MOVEMENT_FRANCAIS;
+const UI_LEGEND_SHIELD_FRANCAIS			 = UI_SHIELD_FRANCAIS		  + COLON_SPACE_ONE + SYMBOL_SHIELD_FRANCAIS;
+const UI_LEGEND_HEART_FRANCAIS			 = UI_HEART_FRANCAIS			  + COLON_SPACE_ONE + SYMBOL_HEART_FRANCAIS;
+const UI_LEGEND_LIFEBLOOD_FRANCAIS		 = UI_LIFEBLOOD_FRANCAIS		  + COLON_SPACE_ONE + SYMBOL_LIFEBLOOD_FRANCAIS;
+const UI_LEGEND_POTION_FRANCAIS			 = UI_POTION_FRANCAIS		  + COLON_SPACE_ONE + SYMBOL_POTION_FRANCAIS;
+const UI_LEGEND_SOULBLOOD_FRANCAIS		 = UI_SOULBLOOD_FRANCAIS		  + COLON_SPACE_ONE + SYMBOL_SOULBLOOD_FRANCAIS;
+const UI_LEGEND_REACTION_POTION_FRANCAIS = UI_REACTION_POTION_FRANCAIS + COLON_SPACE_ONE + SYMBOL_REACTION_POTION_FRANCAIS;
 
 const UI_AUGMENT_FRANCAIS		= "Augmenter";
 const UI_DANGEROUS_FRANCAIS	= "Dangereux";
@@ -388,7 +401,7 @@ function stripStatsFromKeywordsFrancais() {
 	stripStatFromKeywords(STAT_DEX_FRANCAIS);
 }
 
-function translateToEnglishFromFrancais(nonFRANCAIS){
+function translateToFRANCAISFromFrancais(nonFRANCAIS){
 	var result = '';
 	
 	if(nonFRANCAIS == 'AUGMENT') {
@@ -489,7 +502,7 @@ function translateToEnglishFromFrancais(nonFRANCAIS){
 function replaceFrancaisSymbols(secondaryRe, text) {
 	var translation = '';
 	return text.replace(secondaryRe,function(match){
-		translation = translateToEnglishFromFrancais(match);
+		translation = translateToFRANCAISFromFrancais(match);
 		
 		var result = '<span class="keyword '+translation.toUpperCase()+'" data-key="'+toCamelCaseLoop(match)+'">'+toCamelCaseLoop(match)+'</span>';
 		return result;
@@ -499,7 +512,7 @@ function replaceFrancaisSymbols(secondaryRe, text) {
 function replaceFrancaisImmunities(secondaryRe, text) {
 	var translation = '';
 	return text.replace(secondaryRe,function(match){
-		translation = translateToEnglishFromFrancais(match);
+		translation = translateToFRANCAISFromFrancais(match);
 		
 		var result = '<span class="keyword '+translation.toUpperCase()+'" data-key="'+toCamelCaseLoop(match)+'">'+toCamelCaseLoop(match)+'</span>';
 		return result;
@@ -509,7 +522,7 @@ function replaceFrancaisImmunities(secondaryRe, text) {
 this.replaceFrancaisAffinities=function(re, description){
 	var translation = '';
 	return description.replace(re,function(match){
-		translation = translateToEnglishFromFrancais(match);
+		translation = translateToFRANCAISFromFrancais(match);
 		
 		var result = '<div class="affinity '+translation.toUpperCase()+'" title="'+toCamelCaseLoop(match)+'"></div>';
 		return result;
@@ -541,16 +554,24 @@ function replaceFrancaisStats(re, text) {
         c+="offense melee";
       }else if(p3===SYMBOL_RANGE_FRANCAIS){
         c+="offense range";
-      }else if(p3===SYMBOL_ARMOR_FRANCAIS){
+      }else if(p3===SYMBOL_ACTION_FRANCAIS){
         c+="actionMod";
+      }else if(p3===SYMBOL_REACTION_FRANCAIS){
+        c+="reactionMod";
       }else if(p3===SYMBOL_MOVEMENT_FRANCAIS){
         c+="moveMod";
       }else if(p3===SYMBOL_HEART_FRANCAIS){
         c+="heartMod";
+      }else if(p3===SYMBOL_LIFEBLOOD_FRANCAIS){
+        c+="lifebloodMod";
       }else if(p3===SYMBOL_SHIELD_FRANCAIS){
         c+="shieldMod";
       }else if(p3===SYMBOL_POTION_FRANCAIS){
         c+="potionMod";
+      }else if(p3===SYMBOL_SOULBLOOD_FRANCAIS){
+        c+="soulbloodMod";
+      }else if(p3===SYMBOL_REACTION_POTION_FRANCAIS){
+        c+="reactionPotionMod";
       }
       return '<span class="'+c+'">'+(p2==='0'?'&nbsp;':p2)+'</span>';
     });

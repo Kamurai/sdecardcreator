@@ -129,10 +129,14 @@ function stripOffenseFromKeywordsByType(type) {
 
 function stripModFromKeywords() {
 	stripModFromKeywordsByTarget('actionMod');
+	stripModFromKeywordsByTarget('reactionMod');
 	stripModFromKeywordsByTarget('moveMod');
 	stripModFromKeywordsByTarget('potionMod');
+	stripModFromKeywordsByTarget('soulbloodMod');
+	stripModFromKeywordsByTarget('reactionPotionMod');
 	stripModFromKeywordsByTarget('shieldMod');
 	stripModFromKeywordsByTarget('heartMod');
+	stripModFromKeywordsByTarget('lifebloodMod');
 }
 
 function stripModFromKeywordsByTarget(target) {

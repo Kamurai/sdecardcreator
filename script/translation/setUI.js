@@ -1201,6 +1201,8 @@ function setUILanguageControlDexterityDEX() {
 function setUIAbilityTypeList() {
 	setUIAttack();
 	setUISupport();
+	setUIReaction();
+	
 	setUIOffensivePotion();
 	setUISupportPotion();
 	setUIEmergencyPotion();
@@ -1229,6 +1231,15 @@ function setUISupport() {
 	var fr = UI_SUPPORT_FRANCAIS;
 
 	substituteLanguage("uiSupport", en, de, es, fr);
+}
+
+function setUIReaction() {
+	var en = UI_REACTION_ENGLISH;
+	var de = UI_REACTION_DEUTCH;
+	var es = UI_REACTION_ESPANOL;
+	var fr = UI_REACTION_FRANCAIS;
+
+	substituteLanguage("uiReactionCost", en, de, es, fr);
 }
 
 function setUIOffensivePotion() {
@@ -1541,10 +1552,14 @@ function setUIModifiersGroup(){
 	setUILanguageLegendMagic();
 	setUILanguageLegendRange();
 	setUILanguageLegendAction();
+	setUILanguageLegendReaction();
 	setUILanguageLegendMove();
 	setUILanguageLegendShield();
 	setUILanguageLegendHeart();
+	setUILanguageLegendLifeBlood();
 	setUILanguageLegendPotion();
+	setUILanguageLegendSoulblood();
+	setUILanguageLegendReactionPotion();
 }
 
 function setUIModifiers() {
@@ -1601,6 +1616,15 @@ function setUILanguageLegendAction() {
 	substituteLanguage("legendAction", en, de, es, fr);
 }
 
+function setUILanguageLegendReaction() {
+	var en = UI_LEGEND_REACTION_ENGLISH;
+	var de = UI_LEGEND_REACTION_DEUTCH;
+	var es = UI_LEGEND_REACTION_ESPANOL;
+	var fr = UI_LEGEND_REACTION_FRANCAIS;
+
+	substituteLanguage("legendReaction", en, de, es, fr);
+}
+
 function setUILanguageLegendMove() {
 	var en = UI_LEGEND_MOVEMENT_ENGLISH;
 	var de = UI_LEGEND_MOVEMENT_DEUTCH;
@@ -1628,6 +1652,15 @@ function setUILanguageLegendHeart() {
 	substituteLanguage("legendHeart", en, de, es, fr);
 }
 
+function setUILanguageLegendLifeblood() {
+	var en = UI_LEGEND_LIFEBLOOD_ENGLISH;
+	var de = UI_LEGEND_LIFEBLOOD_DEUTCH;
+	var es = UI_LEGEND_LIFEBLOOD_ESPANOL;
+	var fr = UI_LEGEND_LIFEBLOOD_FRANCAIS;
+
+	substituteLanguage("legendLifeblood", en, de, es, fr);
+}
+
 function setUILanguageLegendPotion() {
 	var en = UI_LEGEND_POTION_ENGLISH;
 	var de = UI_LEGEND_POTION_DEUTCH;
@@ -1635,6 +1668,24 @@ function setUILanguageLegendPotion() {
 	var fr = UI_LEGEND_POTION_FRANCAIS;
 
 	substituteLanguage("legendPotion", en, de, es, fr);
+}
+
+function setUILanguageLegendSoulblood() {
+	var en = UI_LEGEND_SOULBLOOD_ENGLISH;
+	var de = UI_LEGEND_SOULBLOOD_DEUTCH;
+	var es = UI_LEGEND_SOULBLOOD_ESPANOL;
+	var fr = UI_LEGEND_SOULBLOOD_FRANCAIS;
+
+	substituteLanguage("legendSoulblood", en, de, es, fr);
+}
+
+function setUILanguageLegendReactionPotion() {
+	var en = UI_LEGEND_REACTION_POTION_ENGLISH;
+	var de = UI_LEGEND_REACTION_POTION_DEUTCH;
+	var es = UI_LEGEND_REACTION_POTION_ESPANOL;
+	var fr = UI_LEGEND_REACTION_POTION_FRANCAIS;
+
+	substituteLanguage("legendReactionPotion", en, de, es, fr);
 }
 
 function setUIStatusesGroup(){

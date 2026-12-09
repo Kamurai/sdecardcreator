@@ -54,10 +54,14 @@ function LegendControl(){
 							'<li class="legendMagic">'+UI_LEGEND_MAGIC_ENGLISH+'</li>'+
 							'<li class="legendRange">'+UI_LEGEND_RANGE_ENGLISH+'</li>'+
 							'<li class="legendAction">'+UI_LEGEND_ACTION_ENGLISH+'</li>'+
+							'<li class="legendReaction">'+UI_LEGEND_REACTION_ENGLISH+'</li>'+
 							'<li class="legendMove">'+UI_LEGEND_MOVEMENT_ENGLISH+'</li>'+
 							'<li class="legendShield">'+UI_LEGEND_SHIELD_ENGLISH+'</li>'+
 							'<li class="legendHeart">'+UI_LEGEND_HEART_ENGLISH+'</li>'+
+							'<li class="legendLifeblood">'+UI_LEGEND_LIFEBLOOD_ENGLISH+'</li>'+
 							'<li class="legendPotion">'+UI_LEGEND_POTION_ENGLISH+'</li>'+
+							'<li class="legendSoulblood">'+UI_LEGEND_SOULBLOOD_ENGLISH+'</li>'+
+							'<li class="legendReactionPotion">'+UI_LEGEND_REACTION_POTION_ENGLISH+'</li>'+
 						'</ul>'+
 					'</div>'+
 				'</div>'+

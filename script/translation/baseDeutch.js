@@ -21,16 +21,20 @@ const DIE_BROWN_DEUTCH		= "N";
 const DIE_PINK_DEUTCH		= "A";
 const DIE_WHITE_DEUTCH		= "W";
 
-const SYMBOL_SWORD_DEUTCH		= "SW";
-const SYMBOL_ARMOR_DEUTCH		= "AC";
-const SYMBOL_MAGIC_DEUTCH		= "MA";
-const SYMBOL_MISSILE_DEUTCH		= "MI";
-const SYMBOL_RANGE_DEUTCH		= "RG";
-const SYMBOL_MOVEMENT_DEUTCH	= "MO";
-const SYMBOL_ACTION_DEUTCH		= "AC";
-const SYMBOL_HEART_DEUTCH		= "HE";
-const SYMBOL_SHIELD_DEUTCH		= "SH";
-const SYMBOL_POTION_DEUTCH		= "PO";
+const SYMBOL_SWORD_DEUTCH			 = "SW";
+//const SYMBOL_ARMOR_DEUTCH		= "AC";
+const SYMBOL_MAGIC_DEUTCH			 = "MA";
+const SYMBOL_MISSILE_DEUTCH			 = "MI";
+const SYMBOL_RANGE_DEUTCH			 = "RG";
+const SYMBOL_MOVEMENT_DEUTCH	 	 = "MO";
+const SYMBOL_ACTION_DEUTCH			 = "AC";
+const SYMBOL_REACTION_DEUTCH		 = "RE";
+const SYMBOL_HEART_DEUTCH			 = "HE";
+const SYMBOL_LIFEBLOOD_DEUTCH		 = "LB";
+const SYMBOL_SHIELD_DEUTCH			 = "SH";
+const SYMBOL_POTION_DEUTCH			 = "PO";
+const SYMBOL_SOULBLOOD_DEUTCH		 = "SB";
+const SYMBOL_REACTION_POTION_DEUTCH  = "RS";
 
 const SYMBOL_AUGMENT_DEUTCH		= "ERWEITERN";
 const SYMBOL_DANGEROUS_DEUTCH	= "GEFÄHRLICH";
@@ -102,7 +106,7 @@ const REG_EX_SYMBOL_DEUTCH 	= /\b(AUGMENT|BANE|HEX|FIRE|KNOCKDOWN|ICE|IMMOBILE|P
 const REG_EX_IMMUNITY_DEUTCH 	= /\b(IMMUNEBANE|IMMUNEHEX|IMMUNEFIRE|IMMUNEKNOCKDOWN|IMMUNEICE|IMMUNEIMMOBILE|IMMUNEPOISON|IMMUNESLOW|IMMUNEALL)\b/g;
 const REG_EX_AFFINITY_DEUTCH 	= /\b(ALLAFFINITY|AMETHYST|AMETHYSTCITRINE|AMETHYSTEMERALD|AMETHYSTRUBY|AMETHYSTSAPPHIRE|CITRINE|CITRINEAMETHYST|CITRINEEMERALD|CITRINERUBY|CITRINESAPPHIRE|EMERALD|EMERALDAMETHYST|EMERALDCITRINE|EMERALDRUBY|EMERALDSAPPHIRE|RUBY|RUBYAMETHYST|RUBYCITRINE|RUBYEMERALD|RUBYSAPPHIRE|SAPPHIRE|SAPPHIREAMETHYST|SAPPHIRECITRINE|SAPPHIREEMERALD|SAPPHIRERUBY)\b/g;
 const REG_EX_STAT_DEUTCH 		= /\b(STR|RUS|WILL|DEX)\b/g;
-const REG_EX_DIE_DEUTCH 		= /(([+-]?[0-9]+)(RG|[BRGEVOSNAW]|ST|SW|MI|MA|AC|MO|HE|SH|PO))\b/g;
+const REG_EX_DIE_DEUTCH 		= /(([+-]?[0-9]+)(RG|[BRGEVOSNAW]|ST|SW|MI|MA|AC|RE|MO|HE|LB|SH|PO|SB|RS))\b/g;
 
 const UI_SAVE_DEUTCH					= "Speichern";
 const UI_LOAD_DEUTCH					= "Belastung";
@@ -172,6 +176,7 @@ const UI_SUB_TITLE_DEUTCH			= "Untertitel";
 
 const UI_MOVEMENT_DEUTCH			= "Bewegen";
 const UI_ACTIONS_DEUTCH				= "Aktionen";
+const UI_REACTIONS_DEUTCH			= "Reaktions";
 
 const UI_BACKGROUND_DEUTCH			= "Hintergrund";
 
@@ -180,7 +185,7 @@ const UI_AVATAR_DEUTCH				= "Benutzerbild";
 
 const UI_DEFAULT_DEUTCH				= "Standard";
 const UI_REMOTE_DEUTCH				= "Fernbedienung";
-const UI_LOCAL_DEUTCH					= "Lokal";
+const UI_LOCAL_DEUTCH				= "Lokal";
 
 const UI_STR_DEUTCH					= STAT_STR_DEUTCH	+ SPACE;
 const UI_ARM_DEUTCH					= STAT_ARM_DEUTCH	+ SPACE;
@@ -189,9 +194,9 @@ const UI_DEX_DEUTCH					= STAT_DEX_DEUTCH	+ SPACE;
 const UI_RNG_DEUTCH					= STAT_RNG_DEUTCH	+ SPACE;
 
 const UI_WOUNDS_DEUTCH				= "Wunden"					+ SPACE;
-const UI_SKULL_POINTS_DEUTCH			= "Schädelpunkte" 			+ SPACE;
+const UI_SKULL_POINTS_DEUTCH		= "Schädelpunkte" 			+ SPACE;
 const UI_POTIONS_DEUTCH				= "Zaubertränke" 			+ SPACE;
-const UI_PET_COST_DEUTCH				= "Kosten für Haustiere" 	+ SPACE;
+const UI_PET_COST_DEUTCH			= "Kosten für Haustiere" 	+ SPACE;
 
 const UI_AFFINITY_DEUTCH						= "Affinität";
 
@@ -244,18 +249,18 @@ const UI_LC_DEXTERITY_DEUTCH	= UI_DEXTERITY_DEUTCH 	+ COLON_SPACE	+ STAT_DEX_DEU
 
 const UI_ATTACK_DEUTCH				= "Attacke";
 const UI_SUPPORT_DEUTCH				= "Unterstützung";
-const UI_OFFENSIVE_POTION_DEUTCH		= "Angriffstrank";
-const UI_SUPORT_POTION_DEUTCH			= "Unterstützungstrank";
-const UI_EMERGENCY_POTION_DEUTCH		= "Notfalltrank";
+const UI_OFFENSIVE_POTION_DEUTCH	= "Angriffstrank";
+const UI_SUPORT_POTION_DEUTCH		= "Unterstützungstrank";
+const UI_EMERGENCY_POTION_DEUTCH	= "Notfalltrank";
 const UI_SPECIAL_DEUTCH				= "Besonders";
 const UI_ARCADE_DEUTCH				= "Arkade";
 const UI_LIST_ARCADE_DEUTCH			= "---"+UI_ARCADE_DEUTCH+"---";
-const UI_SIGNATURE_ATTACK_DEUTCH		= "Signaturangriff";
-const UI_SIGNATURE_SUPPORT_DEUTCH		= "Signaturunterstützung";
-const UI_OVERCHARGE_ATTACK_DEUTCH		= "Überladungsangriff";
+const UI_SIGNATURE_ATTACK_DEUTCH	= "Signaturangriff";
+const UI_SIGNATURE_SUPPORT_DEUTCH	= "Signaturunterstützung";
+const UI_OVERCHARGE_ATTACK_DEUTCH	= "Überladungsangriff";
 const UI_OVERCHARGE_SUPPORT_DEUTCH	= "Überladungsunterstützung";
-const UI_COST_DEUTCH					= "Kosten";
-const UI_NAME_DEUTCH					= "Name";
+const UI_COST_DEUTCH				= "Kosten";
+const UI_NAME_DEUTCH				= "Name";
 const UI_DEFINITION_DEUTCH			= "Definition";
 const UI_ADD_ABILITY_DEUTCH			= "Fähigkeit hinzufügen";
 
@@ -270,39 +275,47 @@ const UI_STATUSES_DEUTCH			= "Status";
 const UI_IMMUNITIES_DEUTCH			= "Immunitäten";
 const UI_AFFINITIES_DEUTCH			= "Affinitäten";
 
-const UI_STAR_DEUTCH				= "Stern";
-const UI_MELEE_DEUTCH				= "Nahkampf";
+const UI_STAR_DEUTCH			= "Stern";
+const UI_MELEE_DEUTCH			= "Nahkampf";
 const UI_MISSILE_DEUTCH			= "Rakete";
-const UI_MAGIC_DEUTCH				= "Magie";
-const UI_RANGE_DEUTCH				= "Reichweite";
+const UI_MAGIC_DEUTCH			= "Magie";
+const UI_RANGE_DEUTCH			= "Reichweite";
 const UI_ACTION_DEUTCH			= "Aktion";
+const UI_REACTION_DEUTCH		= "Reaktion";
 //const UI_MOVEMENT_DEUTCH			= "Bewegung";
 const UI_SHIELD_DEUTCH			= "Schild";
-const UI_HEART_DEUTCH				= "Herz";
+const UI_HEART_DEUTCH			= "Herz";
+const UI_LIFEBLOOD_DEUTCH		= "Lebensblut";
 const UI_POTION_DEUTCH			= "Trank";
+const UI_SOULBLOOD_DEUTCH		= "Seelenblut";
+const UI_REACTION_POTION_DEUTCH	= "Reaktionstrank";
 
 const UI_LEGEND_DEUTCH			= "Legende";
 const UI_LEGEND_STAR_DEUTCH		= UI_STAR_DEUTCH	+ COLON_SPACE_ONE + DIE_STAR_DEUTCH;
 const UI_LEGEND_BLUE_DEUTCH		= UI_BLUE_DEUTCH	+ COLON_SPACE_ONE + DIE_BLUE_DEUTCH;
 const UI_LEGEND_RED_DEUTCH		= UI_RED_DEUTCH		+ COLON_SPACE_ONE + DIE_RED_DEUTCH;
-const UI_LEGEND_GREEN_DEUTCH		= UI_GREEN_DEUTCH	+ COLON_SPACE_ONE + DIE_GREEN_DEUTCH;
+const UI_LEGEND_GREEN_DEUTCH	= UI_GREEN_DEUTCH	+ COLON_SPACE_ONE + DIE_GREEN_DEUTCH;
 const UI_LEGEND_YELLOW_DEUTCH	= UI_YELLOW_DEUTCH	+ COLON_SPACE_ONE + DIE_YELLOW_DEUTCH;
 const UI_LEGEND_PURPLE_DEUTCH	= UI_PURPLE_DEUTCH	+ COLON_SPACE_ONE + DIE_PURPLE_DEUTCH;
 const UI_LEGEND_ORANGE_DEUTCH	= UI_ORANGE_DEUTCH	+ COLON_SPACE_ONE + DIE_ORANGE_DEUTCH;
 const UI_LEGEND_BLACK_DEUTCH	= UI_BLACK_DEUTCH	+ COLON_SPACE_ONE + DIE_BLACK_DEUTCH;
 const UI_LEGEND_BROWN_DEUTCH	= UI_BROWN_DEUTCH	+ COLON_SPACE_ONE + DIE_BROWN_DEUTCH;
-const UI_LEGEND_PINK_DEUTCH	= UI_PINK_DEUTCH	+ COLON_SPACE_ONE + DIE_PINK_DEUTCH;
+const UI_LEGEND_PINK_DEUTCH		= UI_PINK_DEUTCH	+ COLON_SPACE_ONE + DIE_PINK_DEUTCH;
 const UI_LEGEND_WHITE_DEUTCH	= UI_WHITE_DEUTCH	+ COLON_SPACE_ONE + DIE_WHITE_DEUTCH;
 
-const UI_LEGEND_MELEE_DEUTCH		= UI_MELEE_DEUTCH		+ COLON_SPACE_ONE + SYMBOL_SWORD_DEUTCH;
-const UI_LEGEND_MISSILE_DEUTCH	= UI_MISSILE_DEUTCH		+ COLON_SPACE_ONE + SYMBOL_MISSILE_DEUTCH;
-const UI_LEGEND_MAGIC_DEUTCH		= UI_MAGIC_DEUTCH		+ COLON_SPACE_ONE + SYMBOL_MAGIC_DEUTCH;
-const UI_LEGEND_RANGE_DEUTCH		= UI_RANGE_DEUTCH		+ COLON_SPACE_ONE + SYMBOL_RANGE_DEUTCH;
-const UI_LEGEND_ACTION_DEUTCH		= UI_ACTION_DEUTCH		+ COLON_SPACE_ONE + SYMBOL_ACTION_DEUTCH;
-const UI_LEGEND_MOVEMENT_DEUTCH		= UI_MOVEMENT_DEUTCH		+ COLON_SPACE_ONE + SYMBOL_MOVEMENT_DEUTCH;
-const UI_LEGEND_SHIELD_DEUTCH		= UI_SHIELD_DEUTCH		+ COLON_SPACE_ONE + SYMBOL_SHIELD_DEUTCH;
-const UI_LEGEND_HEART_DEUTCH		= UI_HEART_DEUTCH		+ COLON_SPACE_ONE + SYMBOL_HEART_DEUTCH;
-const UI_LEGEND_POTION_DEUTCH		= UI_POTION_DEUTCH		+ COLON_SPACE_ONE + SYMBOL_POTION_DEUTCH;
+const UI_LEGEND_MELEE_DEUTCH			= UI_MELEE_DEUTCH			+ COLON_SPACE_ONE + SYMBOL_SWORD_DEUTCH;
+const UI_LEGEND_MISSILE_DEUTCH			= UI_MISSILE_DEUTCH			+ COLON_SPACE_ONE + SYMBOL_MISSILE_DEUTCH;
+const UI_LEGEND_MAGIC_DEUTCH			= UI_MAGIC_DEUTCH			+ COLON_SPACE_ONE + SYMBOL_MAGIC_DEUTCH;
+const UI_LEGEND_RANGE_DEUTCH			= UI_RANGE_DEUTCH			+ COLON_SPACE_ONE + SYMBOL_RANGE_DEUTCH;
+const UI_LEGEND_ACTION_DEUTCH			= UI_ACTION_DEUTCH			+ COLON_SPACE_ONE + SYMBOL_ACTION_DEUTCH;
+const UI_LEGEND_REACTION_DEUTCH			= UI_REACTION_DEUTCH		+ COLON_SPACE_ONE + SYMBOL_REACTION_DEUTCH;
+const UI_LEGEND_MOVEMENT_DEUTCH			= UI_MOVEMENT_DEUTCH		+ COLON_SPACE_ONE + SYMBOL_MOVEMENT_DEUTCH;
+const UI_LEGEND_SHIELD_DEUTCH			= UI_SHIELD_DEUTCH			+ COLON_SPACE_ONE + SYMBOL_SHIELD_DEUTCH;
+const UI_LEGEND_HEART_DEUTCH			= UI_HEART_DEUTCH			+ COLON_SPACE_ONE + SYMBOL_HEART_DEUTCH;
+const UI_LEGEND_LIFEBLOOD_DEUTCH		= UI_LIFEBLOOD_DEUTCH		+ COLON_SPACE_ONE + SYMBOL_LIFEBLOOD_DEUTCH;
+const UI_LEGEND_POTION_DEUTCH			= UI_POTION_DEUTCH			+ COLON_SPACE_ONE + SYMBOL_POTION_DEUTCH;
+const UI_LEGEND_SOULBLOOD_DEUTCH		= UI_SOULBLOOD_DEUTCH		+ COLON_SPACE_ONE + SYMBOL_SOULBLOOD_DEUTCH;
+const UI_LEGEND_REACTION_POTION_DEUTCH	= UI_REACTION_POTION_DEUTCH	+ COLON_SPACE_ONE + SYMBOL_REACTION_POTION_DEUTCH;
 
 const UI_AUGMENT_DEUTCH		= "Erweitern";
 const UI_DANGEROUS_DEUTCH	= "Gefährlich";
@@ -387,7 +400,7 @@ function stripStatsFromKeywordsDeutch() {
 	stripStatFromKeywords(STAT_DEX_DEUTCH);
 }
 
-function translateToEnglishFromDeutch(nonDEUTCH){
+function translateToDEUTCHFromDeutch(nonDEUTCH){
 	var result = '';
 	
 	if(nonDEUTCH == 'AUGMENT') {
@@ -488,7 +501,7 @@ function translateToEnglishFromDeutch(nonDEUTCH){
 function replaceDeutchSymbols(secondaryRe, text) {
 	var translation = '';
 	return text.replace(secondaryRe,function(match){
-		translation = translateToEnglishFromDeutch(match);
+		translation = translateToDEUTCHFromDeutch(match);
 		
 		var result = '<span class="keyword '+translation.toUpperCase()+'" data-key="'+toCamelCaseLoop(match)+'">'+toCamelCaseLoop(match)+'</span>';
 		return result;
@@ -498,7 +511,7 @@ function replaceDeutchSymbols(secondaryRe, text) {
 function replaceDeutchImmunities(secondaryRe, text) {
 	var translation = '';
 	return text.replace(secondaryRe,function(match){
-		translation = translateToEnglishFromDeutch(match);
+		translation = translateToDEUTCHFromDeutch(match);
 		
 		var result = '<span class="keyword '+translation.toUpperCase()+'" data-key="'+toCamelCaseLoop(match)+'">'+toCamelCaseLoop(match)+'</span>';
 		return result;
@@ -508,7 +521,7 @@ function replaceDeutchImmunities(secondaryRe, text) {
 this.replaceDeutchAffinities=function(re, description){
 	var translation = '';
 	return description.replace(re,function(match){
-		translation = translateToEnglishFromDeutch(match);
+		translation = translateToDEUTCHFromDeutch(match);
 		
 		var result = '<div class="affinity '+translation.toUpperCase()+'" title="'+toCamelCaseLoop(match)+'"></div>';
 		return result;
@@ -550,16 +563,24 @@ function replaceDeutchStats(re, text) {
         c+="offense melee";
       }else if(p3===SYMBOL_RANGE_DEUTCH){
         c+="offense range";
-      }else if(p3===SYMBOL_ARMOR_DEUTCH){
+      }else if(p3===SYMBOL_ACTION_DEUTCH){
         c+="actionMod";
+      }else if(p3===SYMBOL_REACTION_DEUTCH){
+        c+="reactionMod";
       }else if(p3===SYMBOL_MOVEMENT_DEUTCH){
         c+="moveMod";
       }else if(p3===SYMBOL_HEART_DEUTCH){
         c+="heartMod";
+      }else if(p3===SYMBOL_LIFEBLOOD_DEUTCH){
+        c+="lifebloodMod";
       }else if(p3===SYMBOL_SHIELD_DEUTCH){
         c+="shieldMod";
       }else if(p3===SYMBOL_POTION_DEUTCH){
         c+="potionMod";
+      }else if(p3===SYMBOL_SOULBLOOD_DEUTCH){
+        c+="soulbloodMod";
+      }else if(p3===SYMBOL_REACTION_POTION_DEUTCH){
+        c+="reactionPotionMod";
       }
       return '<span class="'+c+'">'+(p2==='0'?'&nbsp;':p2)+'</span>';
     });

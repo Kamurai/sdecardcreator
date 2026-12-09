@@ -799,9 +799,13 @@ span.dice.star{
 .card span.dice,
 .card span.offense,
 .card span.actionMod,
+.card span.reactionMod,
 .card span.moveMod,
 .card span.heartMod,
+.card span.lifebloodMod,
 .card span.potionMod,
+.card span.soulbloodMod,
+.card span.reactionPotionMod,
 .card span.shieldMod{
 	width:40px;
 	height:37px;
@@ -903,6 +907,11 @@ span.dice.star{
 	background-size:40px 30px;
 }
 
+.card span.reactionMod{
+	background:url('image/buttons/ReactionButton.png') no-repeat 0px 3px;
+	background-size:40px 30px;
+}
+
 .card span.moveMod{
 	background:url('image/buttons/moveButton.png') no-repeat 0px 3px;
 	background-size:40px 30px;
@@ -910,6 +919,12 @@ span.dice.star{
 
 .card span.heartMod{
 	background:url('image/heart.png') no-repeat 0px 3px;
+	background-size:40px 30px;
+	height: 30px;
+}
+
+.card span.lifebloodMod{
+	background:url('image/lifeblood.png') no-repeat 0px 3px;
 	background-size:40px 30px;
 	height: 30px;
 }
@@ -923,6 +938,18 @@ span.dice.star{
 
 .card span.potionMod{
 	background:url('image/potion/potion2.png') no-repeat 0px 3px;
+	background-size:40px 30px;
+	height: 30px;
+}
+
+.card span.soulbloodMod{
+	background:url('image/potion/soulblood.png') no-repeat 0px 3px;
+	background-size:40px 30px;
+	height: 30px;
+}
+
+.card span.reactionPotionMod{
+	background:url('image/potion/emergencyPotion3.png') no-repeat 0px 3px;
 	background-size:40px 30px;
 	height: 30px;
 }
@@ -1379,6 +1406,11 @@ span.dice.star{
 
 .card .ability .cost.attack{
 	background: url("image/buttons/attackButton.png") no-repeat;
+	background-size:45px 37px;
+}
+
+.card .ability .cost.reactionCost{
+	background: url("image/buttons/ReactionButton.png") no-repeat;
 	background-size:45px 37px;
 }
 
